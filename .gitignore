@@ -1,0 +1,22 @@
+# Binaries
+reme
+reme.exe
+*.exe
+*.test
+*.prof
+
+# Dependency directories
+vendor/
+
+# Configuration (Global config is in ~/.config/reme)
+config.json
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
